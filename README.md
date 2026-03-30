@@ -1,0 +1,1 @@
+[![Java CI with Gradle](https://github.com/licorisy/autohw6pageobj/actions/workflows/gradle.yml/badge.svg)](https://github.com/licorisy/autohw6pageobj/actions/workflows/gradle.yml)
